@@ -18,7 +18,7 @@ def init_data_file():
 # 加载学生数据
 def load_students():
     with open(DATA_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+         return json.load(f)
 
 # 保存学生数据
 def save_students(students):
